@@ -1,0 +1,157 @@
+{
+  "users": [
+    {
+      "id": "user-001",
+      "name": "Carlos Méndez",
+      "email": "carlos@example.com",
+      "plan": "standard"
+    },
+    {
+      "id": "user-002",
+      "name": "Ana Torres",
+      "email": "ana@example.com",
+      "plan": "premium"
+    },
+    {
+      "id": "user-003",
+      "name": "Luis Gómez",
+      "email": "luis@example.com"
+    },
+    {
+      "id": "user-004",
+      "name": "María Rodríguez",
+      "email": "maria@example.com",
+      "plan": "premium"
+    },
+    {
+      "id": "user-005",
+      "name": "Pedro Sánchez",
+      "email": "pedro@example.com",
+      "plan": "standard"
+    }
+  ],
+  "services": [
+    {
+      "id": "svc-001",
+      "name": "Corte de cabello",
+      "duration_minutes": 60,
+      "price": 80000,
+      "non_refundable": false
+    },
+    {
+      "id": "svc-002",
+      "name": "Masaje relajante",
+      "duration_minutes": 90,
+      "price": 120000,
+      "non_refundable": false
+    },
+    {
+      "id": "svc-003",
+      "name": "Consulta médica express",
+      "duration_minutes": 30,
+      "price": 50000,
+      "non_refundable": true
+    },
+    {
+      "id": "svc-004",
+      "name": "Manicure premium",
+      "duration_minutes": 45,
+      "price": 60000
+    },
+    {
+      "id": "svc-005",
+      "name": "Tratamiento capilar",
+      "duration_minutes": 120,
+      "non_refundable": false
+    }
+  ],
+  "professionals": [
+    {
+      "id": "prof-001",
+      "name": "Dr. Ramírez"
+    },
+    {
+      "id": "prof-002",
+      "name": "Estilista Valentina"
+    },
+    {
+      "id": "prof-003",
+      "name": "Terapeuta Javier"
+    }
+  ],
+  "bookings": [
+    {
+      "id": "book-001",
+      "user_id": "user-001",
+      "service_id": "svc-001",
+      "professional_id": "prof-002",
+      "starts_at": "2026-03-16T09:00:00-05:00",
+      "status": "active",
+      "price_paid": 80000
+    },
+    {
+      "id": "book-002",
+      "user_id": "user-002",
+      "service_id": "svc-002",
+      "professional_id": "prof-003",
+      "starts_at": "2026-03-17T10:00:00Z",
+      "status": "active",
+      "price_paid": 120000
+    },
+    {
+      "id": "book-003",
+      "user_id": "user-001",
+      "service_id": "svc-003",
+      "professional_id": "prof-001",
+      "starts_at": "March 18, 2026 14:00:00",
+      "status": "active",
+      "price_paid": 50000
+    },
+    {
+      "id": "book-004",
+      "user_id": "user-003",
+      "service_id": "svc-001",
+      "professional_id": "prof-002",
+      "starts_at": "2026-01-10T08:00:00-05:00",
+      "status": "active",
+      "price_paid": 80000
+    },
+    {
+      "id": "book-005",
+      "user_id": "user-002",
+      "service_id": "svc-002",
+      "professional_id": "prof-003",
+      "starts_at": "2026-04-20T11:00:00-05:00",
+      "status": "cancelled",
+      "price_paid": 120000,
+      "refund_amount": 60000,
+      "cancelled_at": "2026-04-19T22:00:00Z"
+    },
+    {
+      "id": "book-006",
+      "user_id": "user-004",
+      "service_id": "svc-004",
+      "professional_id": "prof-002",
+      "starts_at": "2026-05-12T15:00:00-05:00",
+      "status": "active",
+      "price_paid": 60000
+    },
+    {
+      "id": "book-007",
+      "user_id": "user-005",
+      "service_id": "svc-001",
+      "professional_id": "prof-001",
+      "starts_at": "2026-06-10T07:30:00-05:00",
+      "status": "active"
+    },
+    {
+      "id": "book-001",
+      "user_id": "user-999",
+      "service_id": "svc-001",
+      "professional_id": "prof-001",
+      "starts_at": "2026-07-01T09:00:00-05:00",
+      "status": "active",
+      "price_paid": 80000
+    }
+  ]
+}

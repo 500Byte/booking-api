@@ -1,0 +1,12 @@
+node_modules/
+.next/
+booking.db
+booking.db-journal
+booking.db-wal
+booking.db-shm
+dist/
+*.tsbuildinfo
+.env
+.env.local
+.DS_Store
+coverage/
